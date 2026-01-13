@@ -2,9 +2,9 @@
 <addon id="plugin.video.scroll" name="Scroll" version="1.0.1+matrix.1" provider-name="scroll"> 
 <requires>
     <import addon="xbmc.python" version="3.0.0"/>
-    <import addon="script.module.requests"/>
-    <import addon="script.module.simplejson"/>
-	<import addon="script.module.kodi-six" />
+    <import addon="script.module.requests" optional="true"/>
+    <import addon="script.module.simplejson" optional="true"/>
+	<import addon="script.module.kodi-six" optional="true"/>
 </requires>  
 <extension point="xbmc.python.pluginsource" library="default.py">
 	<provides>video</provides>
@@ -22,6 +22,8 @@
        <fanart>fanart.jpg</fanart>
     </assets>
 	<news>
+v1.0.1.matrix.1
+- Dependências tornadas opcionais
 v1.0.0.matrix.1
 - Addon modelo
 	</news>
